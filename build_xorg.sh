@@ -92,7 +92,7 @@ declare -a TARBALLS=(
     # Xorg server
     "https://xorg.freedesktop.org/archive/individual/xserver/xorg-server-21.1.10.tar.gz"
     # i3 window manager (minimal "desktop")
-    "https://github.com/i3/i3/releases/download/i3-4.23/i3-4.23.tar.xz"
+    "https://github.com/i3/i3/archive/refs/tags/4.23.tar.gz"
     # i3 dependencies
     "https://github.com/enchansen/i3status-core/archive/refs/tags/v3.1.tar.gz"
     # xkbcommon (keyboard handling for modern X apps)
