@@ -25,7 +25,10 @@ log()  { printf '\n\033[1;34m==>\033[0m %s\n' "$*"; }
 err()  { printf '\033[1;31mERROR:\033[0m %s\n' "$*" >&2; }
 
 download_and_build() {
-    local name="$1"  url="$2"  [configure_opts="$3"]  [make_target="$4"]
+    local name="$1"
+    local url="$2"
+    local configure_opts="${3:-}"
+    local make_target="${4:-}"
 
     log "Building ${name}"
     cd "${SRC_DIR}"
