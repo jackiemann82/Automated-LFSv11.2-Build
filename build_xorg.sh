@@ -94,9 +94,9 @@ declare -a TARBALLS=(
     # i3 window manager (minimal "desktop")
     "https://github.com/i3/i3/archive/refs/tags/4.23.tar.gz"
     # i3 dependencies
-    "https://github.com/enchansen/i3status-core/archive/refs/tags/v3.1.tar.gz"
+    "https://i3wm.org/i3status/i3status-2.15.tar.xz"
     # xkbcommon (keyboard handling for modern X apps)
-    "https://gitlab.freedesktop.org/xorg/lib/libxkbcommon/-/archive/1.6.0/libxkbcommon-1.6.0.tar.gz"
+    "https://xkbcommon.org/download/libxkbcommon-1.6.0.tar.xz"
 )
 
 for url in "${TARBALLS[@]}"; do
