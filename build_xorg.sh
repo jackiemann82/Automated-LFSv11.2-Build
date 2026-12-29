@@ -83,7 +83,7 @@ declare -a TARBALLS=(
     "https://xorg.freedesktop.org/archive/individual/app/xkbcomp-1.4.7.tar.xz"
     "https://xorg.freedesktop.org/archive/individual/lib/libX11-1.8.6.tar.xz"
     "https://xorg.freedesktop.org/archive/individual/app/xinit-1.4.2.tar.xz"
-    "https://xorg.freedesktop.org/archive/individual/app/xterm-3.6a.tar.xz"
+    "https://invisible-island.net/datafiles/release/xterm.tar.gz"
     "https://xorg.freedesktop.org/archive/individual/app/xset-1.2.5.tar.xz"
     "https://xorg.freedesktop.org/archive/individual/app/xdpyinfo-1.3.4.tar.xz"
     "https://xorg.freedesktop.org/archive/individual/app/xhost-1.0.10.tar.xz"
